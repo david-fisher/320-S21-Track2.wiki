@@ -1,9 +1,9 @@
 # Cerberus - Team 11
 
-# Role:
+## Role:
 Authentication
 
-# Team Members
+## Team Members
 - Hannan Rhodes (@HannanSolo) - Team Leader
 - George Wei (@gzhihongwei) - Secretary
 - Dishal Patel () - Customer Liaison
