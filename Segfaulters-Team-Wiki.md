@@ -10,4 +10,4 @@ Simulator Backend
 * Matteo Baeyens (matteoBaeyens) - Integration Liaison
 * Rahul Gajawada (rahulgajawada) - Customer Liaison
 * Calvin Chai (NightDawnEX) - Software Engineer
-* Eilat Tabak (eilattabak) - Product Manager
+* Eilat Tabak (eilattabak) - Project Manager
