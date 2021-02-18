@@ -1,4 +1,4 @@
-# Spinal Code - Team 5
+# Backend Boys - Team 5
 ### Role: API / Backend
 
 ## Team
@@ -9,4 +9,4 @@
 - Edward Farber (Customer Liaison)       -  efarber@umass.edu   - 
 - Sahitya Raipura (Project Manager)      -  sraipura@umass.edu  - 
 
-All documentation and other info related to Spinal Code can be found [here](https://www.notion.so/320-Spinal-Code-8799d3eb26fd4baf82a282c71d2cdfb2)
+All documentation and other info related to Backend Boys can be found [here](https://www.notion.so/320-Spinal-Code-8799d3eb26fd4baf82a282c71d2cdfb2)
