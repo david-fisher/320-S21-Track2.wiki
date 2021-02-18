@@ -1,4 +1,4 @@
-* Team Doge
+* Team Doge: Track 2 Frontend
 * Project Manager: Jhinnie Shome (jhinshome)
 * Team Leader: Jacob Recoulle (jdrecoulle0001)
 * Secretary: Tom McQuade (tommcquade)
