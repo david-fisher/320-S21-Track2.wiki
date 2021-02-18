@@ -6,7 +6,7 @@ Authentication
 ## Team Members
 - Hannan Rhodes (@HannanSolo) - Team Leader
 - George Wei (@gzhihongwei) - Secretary
-- Dishal Patel () - Customer Liaison
+- Dishal Patel (@dishalpatel) - Customer Liaison
 - Jason Canterbury () - Integration Liaison
-- Jeffrey Tran () - Software Engineer
+- Jeffrey Tran (@jeffreyttran) - Software Engineer
 - Marcin Knara (@marcinknara) - Project Manager
