@@ -9,5 +9,5 @@ Simulator Backend
 * Zetang Lei (zetangL) - Secretary
 * Matteo Baeyens (matteoBaeyens) - Integration Liaison
 * Rahul Gajawada (rahulgajawada) - Customer Liaison
-* Calvin Chai (NightDawnEX) - Team Member
+* Calvin Chai (NightDawnEX) - Software Engineer
 * Eilat Tabak (eilattabak) - Product Manager
