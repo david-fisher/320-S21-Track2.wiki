@@ -1,5 +1,5 @@
 # Backend Boys - Team 5
-### Role: API / Backend
+### Role: Scenario Editor Backend
 
 ## Team
 - Chirag Jhawar (Team Lead)              -  cjhawar@umass.edu   - ChiragJhawar
