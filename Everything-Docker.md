@@ -1,8 +1,9 @@
-# Docker Installation Guide
-
-## What is Docker?
+# What is Docker?
 From the [Docker documentation page](https://docs.docker.com/get-started/overview/), "Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications. By taking advantage of Docker’s methodologies for shipping, testing, and deploying code quickly, you can significantly reduce the delay between writing code and running it in production."
 
+***
+
+# Installing Docker
 ## What's Included in Docker Desktop?
 Docker Desktop includes Docker Engine, Docker CLI client, Docker Compose, Notary, Kubernetes, and Credential Helper!
 
@@ -29,4 +30,18 @@ You can check the status of Docker Desktop by looking at your menu bar and locat
 6. Done!
 
 ## Installing on Linux
-Due to the variations in package managers/commands for the different Linux Distributions, it is best to follow the [documentation page](https://docs.docker.com/engine/install/) for installing Docker Engine for the distribution you are running.
+Due to the variations in package managers/commands for the different Linux distributions, it is best to follow the [official installation guide](https://docs.docker.com/engine/install/#server) for installing Docker Engine on your Linux machine.
+
+***
+
+# Running/Stopping the Containers
+## Running the Container
+1. Locate and navigate to your local copy of the repository. Eg. `cd <folder>/ ... cd 320-S21-Track2/`.
+2. Run the command `docker-compose up`. 
+	* Note that this may take a while to complete. If successful, you should see the message "You can now view ethisim in the browser" at the bottom of your terminal.
+	* Alternatively/Optionally you may want to run `docker-compose up -d` where `-d` stands for "detached mode." Detached mode starts the containers in the background and leaves them running.
+
+## Stopping the Container
+1. Hit `Ctrl-C` to gracefully stop the containers.
+	* If running in detached mode, execute the command `docker-compose stop` instead.
+2. (Optional Step) If you only need to stop the Docker services (containers), no further action is required. If you want to rebuild the images or use different images in future builds, you may consider running `docker-compose down`. Consult the [documentation](https://docs.docker.com/compose/reference/down/) for more information on `docker-compose down`. 
