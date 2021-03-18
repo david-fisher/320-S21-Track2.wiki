@@ -41,6 +41,13 @@ Due to the variations in package managers/commands for the different Linux distr
 	* Note that this may take a while to complete. If successful, you should see the message "You can now view ethisim in the browser" at the bottom of your terminal.
 	* Alternatively/Optionally you may want to run `docker-compose up -d` where `-d` stands for "detached mode." Detached mode starts the containers in the background and leaves them running.
 
+
+### Hot Reloading
+If you'd like to run the docker containers with *hot reloading,* run the following command:
+1. `docker-compose -f docker-compose-hot-reload.yaml -f docker-compose.yaml up`
+
+This is an alternative to running the containers in production mode (ie. running `docker-compose up`)
+
 ## Stopping the Container
 1. Hit `Ctrl-C` to gracefully stop the containers.
 	* If running in detached mode, execute the command `docker-compose stop` instead.
