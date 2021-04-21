@@ -96,7 +96,7 @@ https://idp.shibboleth.com/Shibboleth.sso/Status
 ``` 
 in your browser and should see something like this.
 
-![Shibboleth status](shibboleth_status.png)
+![Shibboleth status](https://github.com/david-fisher/320-S21-Track2/blob/cerberus/apache_mod_wsgi/shibboleth_status.png)
 
 If there are any errors, or it doesn't feel right. You can see the logs at 
 
@@ -109,7 +109,7 @@ https://[server ip]/Shibboleth.sso/Login
 
 And enjoy the beauty
 
-![Successful login](login.png)
+![Successful login](https://github.com/david-fisher/320-S21-Track2/blob/cerberus/apache_mod_wsgi/login.png)
 
 
 
