@@ -15,6 +15,7 @@
 ## Cloning the Ethisim Application:
 * Download a copy of the project from the server
 * Fill out the env-template and save as '.env'
-* Add ssl certs to ./ssl
+* Add ssl certs (/eti/pki/tls/certs/ to ./ssl/certs
+* Add ssl private (/eti/pki/tls/private/ to ./ssl/private
 * Add shibboleth config files to ./shib_conf
 * Follow the above instructions for building and running the Docker containers
