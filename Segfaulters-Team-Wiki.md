@@ -15,3 +15,5 @@ Simulator Backend
 
 ## Endpoint Documentations
 https://docs.google.com/document/d/1iL5RgbVrZR_w7PUNcr92rXpdHn7GSKCuI8v04Ba1xGY/edit?usp=sharing
+
+# How to Setup and Use the Simulator Backend
