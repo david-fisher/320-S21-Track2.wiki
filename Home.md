@@ -11,6 +11,7 @@
 ## Continuous Integration & Deployment:
 * Each push to the GitHub repository will trigger a GitHub Action that tests whether or not the application can be built. 
 * Pushes to the `main` and `build-and-deploy` branches will trigger a GitHub Action that builds the static application and deploys it to the server.
+* If neither frontend's source code was changed, it will not test or rebuild the frontend.
 
 ## Cloning the Ethisim Application:
 * Download a copy of the project from the server
